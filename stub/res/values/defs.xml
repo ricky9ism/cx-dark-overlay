@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="actionBarPopupTheme" format="reference|color|boolean"/>
+    <attr name="actionBarSize" format="reference|color|boolean"/>
+    <attr name="actionBarTheme" format="reference|color|boolean"/>
+    <attr name="actionModeCloseButtonStyle" format="reference|color|boolean"/>
+    <attr name="actionModeCloseDrawable" format="reference|color|boolean"/>
+    <attr name="actionModeStyle" format="reference|color|boolean"/>
+    <attr name="bottomSheetDialogTheme" format="reference|color|boolean"/>
+    <attr name="colorAccent" format="reference|color|boolean"/>
+    <attr name="colorControlHighlight" format="reference|color|boolean"/>
+    <attr name="colorControlNormal" format="reference|color|boolean"/>
+    <attr name="colorOnPrimary" format="reference|color|boolean"/>
+    <attr name="colorOnPrimaryContainer" format="reference|color|boolean"/>
+    <attr name="colorOnSecondary" format="reference|color|boolean"/>
+    <attr name="colorOnSurface" format="reference|color|boolean"/>
+    <attr name="colorPrimary" format="reference|color|boolean"/>
+    <attr name="colorPrimaryContainer" format="reference|color|boolean"/>
+    <attr name="colorPrimaryInverse" format="reference|color|boolean"/>
+    <attr name="colorPrimaryVariant" format="reference|color|boolean"/>
+    <attr name="colorSecondary" format="reference|color|boolean"/>
+    <attr name="colorSecondaryVariant" format="reference|color|boolean"/>
+    <attr name="colorSurface" format="reference|color|boolean"/>
+    <attr name="preferenceTheme" format="reference|color|boolean"/>
+    <attr name="snackbarStyle" format="reference|color|boolean"/>
+    <attr name="windowActionBar" format="reference|color|boolean"/>
+    <attr name="windowActionModeOverlay" format="reference|color|boolean"/>
+    <attr name="windowNoTitle" format="reference|color|boolean"/>
+    <color name="color_on_primary">#ff000000</color>
+    <color name="color_primary_inverse">#ff000000</color>
+    <style name="ActionModeCloseButtonStyle" parent=""/>
+    <style name="App.Theme.BottomSheetDialog.DayNight" parent=""/>
+    <style name="AppBaseThemeMaterial.ActionBar" parent=""/>
+    <style name="AppBaseThemeMaterial.ActionMode" parent=""/>
+    <style name="FileManager.Widget.Snackbar.FullWidth" parent=""/>
+    <style name="PreferenceThemeOverlay.v14.Material" parent=""/>
+    <style name="ThemeOverlay.AppCompat.Dark" parent=""/>
+    <style name="filemanager.base.theme" parent=""/>
+    <attr name="counterEnabled" format="reference|color|boolean"/>
+    <attr name="hintEnabled" format="reference|color|boolean"/>
+    <dimen name="abc_control_padding_material">0dp</dimen>
+    <dimen name="preference_dropdown_padding_start">0dp</dimen>
+    <dimen name="preference_seekbar_padding_horizontal">0dp</dimen>
+    <dimen name="preference_seekbar_padding_vertical">0dp</dimen>
+    <dimen name="preference_seekbar_value_minWidth">0dp</dimen>
+    <item type="id" name="file_extension"/>
+    <item type="id" name="file_name"/>
+    <item type="id" name="filename_layout"/>
+    <item type="id" name="icon_frame"/>
+    <item type="id" name="seekbar"/>
+    <item type="id" name="seekbar_value"/>
+    <item type="id" name="spinner"/>
+    <style name="FileManager.Widget.TextInputLayout.OutlineBox.Denser" parent=""/>
+    <style name="PreferenceCategoryTitleTextStyle" parent=""/>
+    <style name="PreferenceSummaryTextStyle" parent=""/>
+    <style name="Widget.AlertDialog.Less" parent=""/>
+</resources>

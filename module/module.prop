@@ -1,0 +1,6 @@
+id=cx_dark_overlay
+name=CX Dark Overlay
+version=3.6
+versionCode=27
+author=Muse for Ricky
+description=Static RRO overlay dark theme for CX File Explorer (com.cxinventor.file.explorer). Original APK untouched. Disable module + reboot to revert. Action shows overlay diagnostics.
