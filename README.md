@@ -8,6 +8,10 @@ The CX app itself is not modified, repacked, or redistributed.
 Tested with CX File Explorer 2.8.3 on a Galaxy S22 Ultra (SM-S908B),
 Android 16, KernelSU Next.
 
+## Screenshot
+
+<img src="cx-file-explorer-dark-theme.jpg" alt="CX File Explorer dark theme using CX Dark Overlay" width="360">
+
 ## Requirements
 
 - A rooted phone with KernelSU or Magisk
